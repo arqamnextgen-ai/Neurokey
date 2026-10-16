@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --canvas-ivory: #fbfbf9;
+    --oxford-navy: #0f172a;
+    --silk-hairline: rgba(15, 23, 42, 0.07);
+    --harvard-crimson: #8b0000;
+    --crimson-subtle: rgba(139, 0, 0, 0.08);
+    --quantum-azure: #0284c7;
+    --azure-subtle: rgba(2, 132, 199, 0.08);
+  }
+
+  body {
+    background-color: var(--canvas-ivory);
+    color: var(--oxford-navy);
+    font-family: 'Tenor Sans', sans-serif;
+    letter-spacing: -0.01em;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif-headline {
+    font-family: 'Bodoni Moda', Georgia, serif;
+    letter-spacing: -0.02em;
+  }
+
+  code, pre, .font-mono-telemetry {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Astropic Editorial Luxury Accents */
+.silk-border {
+  border: 1px solid rgba(15, 23, 42, 0.07);
+}
+
+.silk-border-b {
+  border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+}
+
+.silk-border-t {
+  border-top: 1px solid rgba(15, 23, 42, 0.07);
+}
+
+.glass-nav-header {
+  background-color: rgba(251, 251, 249, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.hero-radial-diffusion {
+  background: radial-gradient(
+    circle at 50% 40%,
+    rgba(139, 0, 0, 0.07) 0%,
+    rgba(2, 132, 199, 0.05) 45%,
+    rgba(251, 251, 249, 0) 70%
+  );
+}
+
+.action-btn-standard {
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fbfbf9;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.15);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 0, 0, 0.4);
+}
+
+/* Subtle Pulses and Kinetic Effects */
+@keyframes synapPulse {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+
+.animate-synapse {
+  animation: synapPulse 3s ease-in-out infinite;
+}

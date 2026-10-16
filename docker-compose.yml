@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  neurokey-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: neurokey-api-gateway
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=production
+      - EEG_ADAPTER_TYPE=MOCK_SIMULATION
+      - DEFAULT_ABSTENTION_THRESHOLD=0.65
+      - REQUIRE_2FA_ON_CONSEQUENTIAL_ACTIONS=true
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/health')"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
