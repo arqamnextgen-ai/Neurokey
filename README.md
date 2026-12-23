@@ -55,16 +55,11 @@
 - **Node.js 18+** and **npm**
 - **Git**
 
-### 1. Clone & Environment Setup
-Copy `.env.example` to `.env` if you want to customize local settings (`.env` is gitignored and never committed):
-
+### 1. Clone Repository
 ```bash
 git clone https://github.com/arqamnextgen-ai/Neurokey.git
 cd Neurokey
-cp .env.example .env
 ```
-
-*(Windows PowerShell: `Copy-Item .env.example .env`)*
 
 ### 2. Backend (FastAPI — Port 8000)
 ```powershell
