@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EEF1F2"/>
+      <stop offset="100%" stop-color="#DFE5E8"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F7F8F7"/>
+      <stop offset="100%" stop-color="#E7ECEE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#wall)"/>
+  <!-- Calm architectural light shaft -->
+  <polygon points="1050,0 1600,0 1600,680 780,680" fill="#FFFFFF" opacity="0.45"/>
+  <!-- Minimalist desk surface -->
+  <rect x="0" y="620" width="1600" height="280" fill="url(#desk)"/>
+  <line x1="0" y1="620" x2="1600" y2="620" stroke="#CBD5DC" stroke-width="2"/>
+  <!-- Matte dark research monitor -->
+  <rect x="420" y="210" width="760" height="350" rx="14" fill="#101B2D"/>
+  <rect x="436" y="226" width="728" height="318" rx="8" fill="#0D1626"/>
+  <!-- Stand -->
+  <rect x="765" y="560" width="70" height="60" fill="#9AA7B2"/>
+  <rect x="665" y="616" width="270" height="10" rx="5" fill="#7D8C98"/>
+  <!-- Minimal signal grid inside monitor -->
+  <g stroke="#69B9C8" stroke-opacity="0.12" stroke-width="1">
+    <line x1="460" y1="290" x2="1140" y2="290"/>
+    <line x1="460" y1="360" x2="1140" y2="360"/>
+    <line x1="460" y1="430" x2="1140" y2="430"/>
+    <line x1="460" y1="500" x2="1140" y2="500"/>
+  </g>
+  <path d="M460 290 C510 265, 550 315, 600 285 S700 265, 760 295 S880 315, 960 280 S1060 268, 1140 292" fill="none" stroke="#3C9B91" stroke-width="2"/>
+  <path d="M460 360 C520 340, 560 385, 620 355 S730 335, 790 365 S910 382, 990 352 S1080 342, 1140 362" fill="none" stroke="#69B9C8" stroke-width="1.8"/>
+  <path d="M460 430 C520 412, 570 448, 630 426 S750 410, 810 436 S920 450, 1000 422 S1090 412, 1140 432" fill="none" stroke="#8277B5" stroke-width="1.6"/>
+  <path d="M460 500 C515 488, 565 512, 625 496 S740 486, 800 502 S915 510, 995 492 S1085 486, 1140 500" fill="none" stroke="#8AA397" stroke-width="1.6"/>
+  <!-- Minimalist assistive interface card -->
+  <rect x="190" y="590" width="180" height="44" rx="8" fill="#101B2D"/>
+  <circle cx="220" cy="612" r="6" fill="#3C9B91"/>
+  <rect x="238" y="608" width="104" height="8" rx="4" fill="#D8E0E5" opacity="0.7"/>
+  <!-- Subtle technical notebook -->
+  <rect x="1240" y="655" width="210" height="90" rx="6" fill="#FFFFFF" stroke="#CBD5DC" stroke-width="1.5"/>
+  <line x1="1264" y1="684" x2="1426" y2="684" stroke="#D8E0E5" stroke-width="3"/>
+  <line x1="1264" y1="704" x2="1390" y2="704" stroke="#D8E0E5" stroke-width="3"/>
+  <line x1="1264" y1="724" x2="1350" y2="724" stroke="#3C9B91" stroke-width="3"/>
+</svg>

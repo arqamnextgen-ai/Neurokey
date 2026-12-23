@@ -2,95 +2,139 @@
 
 @layer base {
   :root {
-    --canvas-ivory: #fbfbf9;
-    --oxford-navy: #0f172a;
-    --silk-hairline: rgba(15, 23, 42, 0.07);
-    --harvard-crimson: #8b0000;
-    --crimson-subtle: rgba(139, 0, 0, 0.08);
-    --quantum-azure: #0284c7;
-    --azure-subtle: rgba(2, 132, 199, 0.08);
+    --nk-midnight: #101B2D;
+    --nk-midnight-elevated: #16243A;
+    --nk-midnight-deep: #0B1320;
+    --nk-clinical-white: #F7F8F7;
+    --nk-teal: #3C9B91;
+    --nk-cyan: #69B9C8;
+    --nk-violet: #8277B5;
+    --nk-graphite: #303A46;
+    --nk-silver: #D8E0E5;
+    --nk-sage: #8AA397;
+    --nk-amber: #D4A45F;
+    --nk-coral: #C96C72;
+  }
+
+  html {
+    scroll-behavior: smooth;
   }
 
   body {
-    background-color: var(--canvas-ivory);
-    color: var(--oxford-navy);
-    font-family: 'Tenor Sans', sans-serif;
-    letter-spacing: -0.01em;
+    background-color: var(--nk-clinical-white);
+    color: var(--nk-midnight);
+    font-family: 'Inter', 'Didot', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    letter-spacing: -0.008em;
     overflow-x: hidden;
   }
 
-  h1, h2, h3, .font-serif-headline {
-    font-family: 'Bodoni Moda', Georgia, serif;
-    letter-spacing: -0.02em;
-  }
-
-  code, pre, .font-mono-telemetry {
-    font-family: 'JetBrains Mono', monospace;
+  /* Focus accessibility ring */
+  :focus-visible {
+    outline: 2px solid var(--nk-teal);
+    outline-offset: 2px;
   }
 }
 
-/* Astropic Editorial Luxury Accents */
-.silk-border {
-  border: 1px solid rgba(15, 23, 42, 0.07);
+/* ASTROPIC NeuroKey Typography Utilities */
+.font-display {
+  font-family: 'Sora', 'Didot', 'Bodoni Moda', Georgia, serif;
+  letter-spacing: -0.025em;
 }
 
-.silk-border-b {
-  border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+.font-didot {
+  font-family: 'Didot', 'Bodoni Moda', Georgia, serif;
+  letter-spacing: -0.015em;
 }
 
-.silk-border-t {
-  border-top: 1px solid rgba(15, 23, 42, 0.07);
+.font-editorial {
+  font-family: 'Source Serif 4', 'Didot', Georgia, serif;
+  letter-spacing: -0.01em;
 }
 
-.glass-nav-header {
-  background-color: rgba(251, 251, 249, 0.94);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+.font-ui {
+  font-family: 'Inter', 'Didot', system-ui, sans-serif;
 }
 
-.hero-radial-diffusion {
-  background: radial-gradient(
-    circle at 50% 40%,
-    rgba(139, 0, 0, 0.07) 0%,
-    rgba(2, 132, 199, 0.05) 45%,
-    rgba(251, 251, 249, 0) 70%
-  );
+.font-mono-tech {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
 }
 
-.action-btn-standard {
-  height: 36px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 6px;
-  font-size: 0.8125rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+/* Surface & Divider Utilities */
+.nk-hairline-light {
+  border-color: rgba(48, 58, 70, 0.14);
 }
 
-/* Custom Scrollbar */
+.nk-hairline-dark {
+  border-color: rgba(216, 224, 229, 0.14);
+}
+
+.nk-grid-dark {
+  background-image:
+    linear-gradient(rgba(105, 185, 200, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(105, 185, 200, 0.055) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.nk-grid-light {
+  background-image:
+    linear-gradient(rgba(16, 27, 45, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16, 27, 45, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Glass navigation headers */
+.nk-nav-dark {
+  background-color: rgba(16, 27, 45, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.nk-nav-light {
+  background-color: rgba(247, 248, 247, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* Tabular scrollbar */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #fbfbf9;
+  background: var(--nk-clinical-white);
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(15, 23, 42, 0.15);
+  background: rgba(48, 58, 70, 0.25);
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(139, 0, 0, 0.4);
+  background: var(--nk-teal);
 }
 
-/* Subtle Pulses and Kinetic Effects */
-@keyframes synapPulse {
-  0%, 100% { transform: scale(1); opacity: 0.8; }
-  50% { transform: scale(1.08); opacity: 1; }
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
-.animate-synapse {
-  animation: synapPulse 3s ease-in-out infinite;
+.reduced-motion *, .reduced-motion *::before, .reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+@keyframes nkPulseSlow {
+  0%, 100% { opacity: 0.7; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+.animate-nk-pulse {
+  animation: nkPulseSlow 3.2s ease-in-out infinite;
 }
